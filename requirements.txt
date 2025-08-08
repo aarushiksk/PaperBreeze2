@@ -1,0 +1,23 @@
+# Core dependencies
+fastapi
+uvicorn
+streamlit
+requests
+python-multipart
+
+# PDF processing
+pdfplumber
+PyMuPDF
+
+# AI and ML
+transformers
+langchain-text-splitters
+langchain-google-genai
+google-generativeai
+
+# Vector database
+pinecone-client
+
+# Utilities
+python-dotenv
+pydantic
